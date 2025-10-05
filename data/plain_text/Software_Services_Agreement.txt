@@ -1,0 +1,51 @@
+SOFTWARE SERVICES AGREEMENT
+This Software Services Agreement ("Agreement") is made and entered into as of 04/10/2025 ("Effective Date").
+BETWEEN:
+ABC
+(hereinafter referred to as the "Freelancer")
+Address: #2034, Sunflower Apts, Whitefield, Bengaluru, Karnataka- 560010
+GSTIN: 27ABCDE1234F1Z
+AND
+XYZ
+(hereinafter referred to as the "Client")
+Address: #1032, Jasmine Apts, Koramangla, Bengaluru- Karnataka- 560013
+GSTIN: 29ABCDE1234F1Z
+(The Freelancer and the Client are hereinafter referred to individually as a "Party" and collectively as the "Parties").
+WHEREAS:
+A. The Freelancer is engaged in the business of providing software development and related services.
+B. The Client wishes to engage the Freelancer to provide such services on the terms and conditions set forth herein.
+NOW, THEREFORE, the Parties agree as follows:
+1. SCOPE OF SERVICES
+The Freelancer agrees to provide the following services:
+App dev
+2. TERM OF AGREEMENT
+This Agreement shall commence on 2025-10-10 and shall continue until 2025-11-11, unless terminated earlier.
+3. PAYMENT TERMS
+3.1. In consideration for the services, the Client shall pay the Freelancer as per the following schedule:
+[Payment Terms not specified]
+3.2. All payments are in Indian Rupees (INR) and are exclusive of applicable taxes like GST.
+3.3. Invoices are payable within 15 days. A late payment penalty of 2% per month shall be levied on overdue invoices.
+4. ACCEPTANCE CRITERIA
+Testing edge cases
+5. CHANGE MANAGEMENT
+Not more than 3 days
+6. INTELLECTUAL PROPERTY RIGHTS
+Upon full payment, all intellectual property rights in the software developed shall be the exclusive property of the Client. The Freelancer retains rights only to its pre-existing materials.
+7. CONFIDENTIALITY & DATA PROTECTION
+7.1. Both Parties shall maintain the confidentiality of all proprietary information disclosed during this Agreement.
+7.2. Both Parties agree to comply with the provisions of the Digital Personal Data Protection (DPDP) Act, 2023, and other applicable data protection laws in India.
+8. LIMITATION OF LIABILITY
+The total liability of either Party under this Agreement shall not exceed the total fees paid by the Client. Neither Party shall be liable for any indirect or consequential damages.
+9. TERMINATION
+Either Party may terminate this Agreement with 30 days written notice. The Client shall pay for all services rendered up to the termination date.
+10. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts in Bengaluru, India. Disputes shall first be resolved through amicable negotiation, failing which they shall be referred to arbitration under the Arbitration and Conciliation Act, 1996.
+11. ENTIRE AGREEMENT
+This Agreement, including any Annexures, constitutes the entire understanding between the Parties.
+IN WITNESS WHEREOF, the Parties have executed this Agreement.
+_________________________
+ABC
+(Freelancer)
+_________________________
+XYZ
+(Client)

@@ -1,0 +1,50 @@
+# =====================
+# OS & Editor junk
+# =====================
+
+# macOS system files
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
+*.code-workspace
+
+# Python bytecode (if using Python scripts)
+__pycache__/
+*.py[cod]
+
+# Environment files (if any)
+.env
+.venv/
+venv/
+
+# =====================
+# Data (currently included)
+# =====================
+
+# Keeping raw_contracts tracked for now
+# Later will uncomment this line to ignore them:
+# data/raw_contracts/
+
+# Ignore temporary or backup files
+*.bak
+*.tmp
+*.swp
+*~
+
+
+# =====================
+# Jupyter Notebook Checkpoints (if used)
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Misc
+# =====================
+# Log files
+*.log
+
+# Ignore compiled files or binaries
+*.exe
+*.out
+*.class
