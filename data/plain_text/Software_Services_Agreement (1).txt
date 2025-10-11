@@ -1,0 +1,73 @@
+SOFTWARE SERVICES AGREEMENT
+This Software Services Agreement ("Agreement") is made and entered into as of 10/10/2025 ("Effective Date").
+BETWEEN:
+ABC Tech LLP
+(hereinafter referred to as the "Service Provider")
+Address: 502, Tech Park Tower, Hinjewadi Phase 1, Pune, Maharashtra – 411057
+GSTIN: 27ABCTE4567F1Z5
+AND
+XYZ Solutions Pvt. Ltd.
+(hereinafter referred to as the "Client")
+Address: 14th Floor, Global Business Hub, Whitefield, Bengaluru, Karnataka – 560066
+GSTIN: 29XYZSO7890F1Z6
+(The Service Provider and the Client are hereinafter referred to individually as a "Party" and collectively as the "Parties").
+WHEREAS:
+A. The Service Provider is engaged in the business of providing software development and related services.
+B. The Client wishes to engage the Service Provider to provide such services on the terms and conditions set forth herein.
+NOW, THEREFORE, the Parties agree as follows:
+1. SCOPE OF SERVICES
+The Service Provider agrees to provide the following services:
+Project Description / Scope: Development of a custom cloud-based inventory management system with the following deliverables:
+Web application with role-based access control
+Real-time stock tracking and reporting dashboards
+API integration with existing ERP system
+Mobile-friendly responsive UI
+Documentation and training for client team
+2. TERM OF AGREEMENT
+This Agreement shall commence on 2025-11-15 and shall continue until 2026-05-15, unless terminated earlier.
+3. PAYMENT TERMS
+3.1. In consideration for the services, the Client shall pay the Service Provider as per the following schedule:
+1. Upon completion of Project initiation & requirement finalization: ₹200000
+2. Upon completion of Prototype & UI approval: ₹300000
+3. Upon completion of Beta release with core modules: ₹400000
+4. Upon completion of Final delivery & deployment: ₹299999
+3.2. All payments are in Indian Rupees (INR) and are exclusive of applicable taxes like GST.
+3.3. Invoices are payable within 15 days. A late payment penalty of 2% per month shall be levied on overdue invoices.
+4. ACCEPTANCE CRITERIA
+Acceptance Criteria: Deliverables will be tested against agreed specifications. Acceptance occurs after successful UAT (User Acceptance Testing) and written approval by the Client.
+Revision / Change Management Process: Any scope changes must be documented via a Change Request (CR). Impact on cost and timeline will be mutually agreed before implementation.
+Termination Notice Period: 30 days
+Governing Law & Jurisdiction: The courts in Bengaluru, India
+5. CHANGE MANAGEMENT
+Confidentiality & Data Protection: Both parties agree to comply with the DPDP Act, 2023 for handling sensitive data.
+Intellectual Property Rights: All source code and deliverables will be transferred to the Client upon final payment.
+Project Deliverables Checklist: Source code, deployment scripts, documentation, training material.
+Service Level Agreement (SLA): Bug fixes within 5 business days; critical issues resolved within 24 hours.
+Maintenance & Support Terms: 6 months of free support post-deployment; extended AMC available at 15% of project cost annually.
+Non-Solicitation / Non-Compete: Neither party shall solicit employees of the other for 12 months post-project.
+Contact Details:
+Developer: support@abctech.com | +91-9876543210
+Client: itadmin@xyzsolutions.com | +91-9123456780
+Reference/Agreement Number: SSA/ABC/XYZ/2025/112
+Annexures / Attachments: Technical specifications, payment schedule, SLA details.
+Digital / Electronic Signatures: To be executed via DocuSign or equivalent platform.
+6. INTELLECTUAL PROPERTY RIGHTS
+Upon full payment, all intellectual property rights in the software developed shall be the exclusive property of the Client. The Service Provider retains rights only to its pre-existing materials.
+7. CONFIDENTIALITY & DATA PROTECTION
+7.1. Both Parties shall maintain the confidentiality of all proprietary information disclosed during this Agreement.
+7.2. Both Parties agree to comply with the provisions of the Digital Personal Data Protection (DPDP) Act, 2023, and other applicable data protection laws in India.
+8. LIMITATION OF LIABILITY
+The total liability of either Party under this Agreement shall not exceed the total fees paid by the Client. Neither Party shall be liable for any indirect or consequential damages.
+9. TERMINATION
+Either Party may terminate this Agreement with 30 days written notice. The Client shall pay for all services rendered up to the termination date.
+10. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts in bengaluru, India. Disputes shall first be resolved through amicable negotiation, failing which they shall be referred to arbitration under the Arbitration and Conciliation Act, 1996.
+11. ENTIRE AGREEMENT
+This Agreement, including any Annexures, constitutes the entire understanding between the Parties.
+IN WITNESS WHEREOF, the Parties have executed this Agreement.
+_________________________
+ABC Tech LLP
+(Service Provider)
+_________________________
+XYZ Solutions Pvt. Ltd.
+(Client)

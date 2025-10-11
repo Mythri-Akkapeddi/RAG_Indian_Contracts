@@ -1,0 +1,77 @@
+Agreement Ref: SSA/RS/PS/2025/212
+SOFTWARE SERVICES AGREEMENT
+This Software Services Agreement ("Agreement") is made and entered into as of 10/10/2025 ("Effective Date").
+BETWEEN:
+Rohan Sharma LLP
+(hereinafter referred to as the "Service Provider")
+Address: 210, Skyline Business Plaza, Nehru Place, New Delhi – 110019
+GSTIN: 07ROHNS1234F1Z8
+Contact: Developer: contact@rohansharma.com | +91-9812345678  Client: priya@psenterprises.com | +91-9834567890
+AND
+Priya Singh Enterprises
+(hereinafter referred to as the "Client")
+Address: 3rd Floor, Infinity IT Park, Salt Lake Sector V, Kolkata, West Bengal – 700091
+GSTIN: 19PRIYA5678F1Z2
+Contact: Developer: contact@rohansharma.com | +91-9812345678  Client: priya@psenterprises.com | +91-9834567890
+(The Service Provider and the Client are hereinafter referred to individually as a "Party" and collectively as the "Parties").
+WHEREAS:
+A. The Service Provider is engaged in the business of providing software development and related services.
+B. The Client wishes to engage the Service Provider to provide such services on the terms and conditions set forth herein.
+NOW, THEREFORE, the Parties agree as follows:
+1. SCOPE OF SERVICES
+The Service Provider agrees to provide the following services:
+Project Description / Scope: Development of a mobile-first e-commerce platform with:
+Product catalog and search functionality
+Secure payment gateway integration
+Order tracking and push notifications
+Admin dashboard for inventory and sales analytics
+Deployment on AWS cloud with CI/CD pipeline
+2. DELIVERABLES CHECKLIST
+The following items will be delivered to the Client:
+Source code, deployment guide, admin manual, training session.
+3. TERM OF AGREEMENT
+This Agreement shall commence on 2025-12-01 and shall continue until 2026-06-30, unless terminated earlier.
+4. PAYMENT TERMS
+3.1. In consideration for the services, the Client shall pay the Service Provider as per the following schedule:
+1. Upon completion of Requirement gathering & design approval: ₹150000
+2. Upon completion of MVP release with core shopping flow: ₹350000
+3. Upon completion of Beta release with payment integration: ₹399999
+4. Upon completion of Final delivery & deployment: ₹300000
+3.2. All payments are in Indian Rupees (INR) and are exclusive of applicable taxes like GST.
+3.3. Invoices are payable within 15 days. A late payment penalty of 2% per month shall be levied on overdue invoices.
+5. ACCEPTANCE CRITERIA
+Deliverables will be validated through UAT sessions. Written sign-off by the Client constitutes acceptance.
+Revision / Change Management Process: Scope changes must be raised via Change Request (CR). Revised costs and timelines will be mutually agreed before execution.
+Termination Notice Period: 30 days
+6. CHANGE MANAGEMENT
+Scope changes must be raised via Change Request (CR). Revised costs and timelines will be mutually agreed before execution.
+7. INTELLECTUAL PROPERTY RIGHTS
+Upon full payment, all intellectual property rights in the software developed shall be the exclusive property of the Client. The Service Provider retains rights only to its pre-existing materials.
+8. CONFIDENTIALITY & DATA PROTECTION
+7.1. Both Parties shall maintain the confidentiality of all proprietary information disclosed during this Agreement.
+7.2. Both Parties agree to comply with the provisions of the Digital Personal Data Protection (DPDP) Act, 2023, and other applicable data protection laws in India.
+9. SERVICE LEVEL AGREEMENT (SLA)
+Critical issues resolved within 12 hours
+Non-critical bugs fixed within 5 business days
+10. MAINTENANCE & SUPPORT
+12 months of free support; AMC available at 20% of project cost annually.
+11. LIMITATION OF LIABILITY
+The total liability of either Party under this Agreement shall not exceed the total fees paid by the Client. Neither Party shall be liable for any indirect or consequential damages.
+12. NON-SOLICITATION
+During the term of this Agreement and for one year thereafter, neither party shall solicit for employment any of the other party's employees or contractors involved in this project.
+13. TERMINATION
+Either Party may terminate this Agreement with 30 days written notice. The Client shall pay for all services rendered up to the termination date.
+14. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of The courts in New Delhi, India. Disputes shall first be resolved through amicable negotiation, failing which they shall be referred to arbitration under the Arbitration and Conciliation Act, 1996.
+15. ENTIRE AGREEMENT
+This Agreement, including any Annexures, constitutes the entire understanding between the Parties.
+Annexures:
+Technical scope document, payment schedule, SLA terms.
+IN WITNESS WHEREOF, the Parties have executed this Agreement.
+This Agreement may be executed in counterparts and delivered by electronic means, and the Parties agree that such electronic signatures are valid and binding.
+_________________________
+Rohan Sharma LLP
+(Service Provider)
+_________________________
+Priya Singh Enterprises
+(Client)
