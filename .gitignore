@@ -25,6 +25,7 @@ venv/
 # Keeping raw_contracts tracked for now
 # Later will uncomment this line to ignore them:
 # data/raw_contracts/
+data/embeddings/
 
 # Ignore temporary or backup files
 *.bak
